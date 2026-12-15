@@ -40,6 +40,7 @@
     --color-border: #30352C;
     --color-text: #F5F5EF;
     --color-text-muted: #A5AA9C;
+    --color-leaf-deep: #A5D18A;
 }
 
 /* CSS Reset */
@@ -47,6 +48,17 @@
 *::before,
 *::after {
   box-sizing: border-box;
+}
+/* Accessibility: Keyboard Focus */
+
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+button:focus:not(:focus-visible),
+a:focus:not(:focus-visible) {
+  outline: none;
 }
 
 * {
@@ -685,9 +697,9 @@ button {
 }
 
 .contact-links a:hover {
-  background: var(--color-leaf);
-  border-color: var(--color-leaf);
-  color: #FFFFFF;
+  background: var(--color-leaf-deep);
+  border-color: var(--color-leaf-deep);
+  color: var(--color-background);
 }
 
 /* Responsive Contact */
