@@ -34,7 +34,13 @@
   --radius-lg: 24px;
   --radius-full: 999px;
 }
-
+[data-theme="dark"] {
+    --color-background: #141611;
+    --color-surface: #20231D;
+    --color-border: #30352C;
+    --color-text: #F5F5EF;
+    --color-text-muted: #A5AA9C;
+}
 
 /* CSS Reset */
 *,
@@ -243,6 +249,18 @@ button {
     border-radius: var(--radius-md);
   }
 
+  .nav-menu {
+    order: 4;
+}
+
+.theme-toggle {
+    order: 2;
+}
+
+.menu-toggle {
+    order: 3;
+}
+  
   .site-nav .nav-menu.is-open {
     display: flex;
   }
@@ -720,4 +738,22 @@ button {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
+}
+
+.theme-toggle {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+    background: var(--color-surface);
+    color: var(--color-text);
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: auto;
+}
+
+.theme-toggle:hover {
+    background: var(--color-border);
 }
