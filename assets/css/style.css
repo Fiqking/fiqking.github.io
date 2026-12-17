@@ -1,25 +1,23 @@
-
 /* ========================================
    FIQKING — PORTFOLIO WEBSITE
    Design System: Tropical Fusion
    ======================================== */
-
 
 /* 1. DESIGN TOKENS
 ======================================== */
 
 :root {
   /* Colors */
-  --color-primary: #F6C945;
-  --color-primary-soft: #FCE88B;
-  --color-leaf: #78A94B;
-  --color-leaf-deep: #356B3B;
+  --color-primary: #f6c945;
+  --color-primary-soft: #fce88b;
+  --color-leaf: #78a94b;
+  --color-leaf-deep: #356b3b;
 
-  --color-background: #FAFAF6;
-  --color-surface: #FFFFFF;
-  --color-border: #EAECE5;
+  --color-background: #fafaf6;
+  --color-surface: #ffffff;
+  --color-border: #eaece5;
   --color-text: #242820;
-  --color-text-muted: #73786D;
+  --color-text-muted: #73786d;
 
   /* Typography */
   --font-primary: "Plus Jakarta Sans", sans-serif;
@@ -44,18 +42,16 @@
   --radius-full: 999px;
 }
 
-
 /* Dark Theme */
 
 [data-theme="dark"] {
   --color-background: #141611;
-  --color-surface: #20231D;
-  --color-border: #30352C;
-  --color-text: #F5F5EF;
-  --color-text-muted: #A5AA9C;
-  --color-leaf-deep: #A5D18A;
+  --color-surface: #20231d;
+  --color-border: #30352c;
+  --color-text: #f5f5ef;
+  --color-text-muted: #a5aa9c;
+  --color-leaf-deep: #a5d18a;
 }
-
 
 /* 2. RESET & GLOBAL STYLES
 ======================================== */
@@ -112,7 +108,6 @@ ol {
   list-style: none;
 }
 
-
 /* Accessibility: Keyboard Focus */
 
 :focus-visible {
@@ -125,15 +120,11 @@ a:focus:not(:focus-visible) {
   outline: none;
 }
 
-
 /* 3. GLOBAL LAYOUT
 ======================================== */
 
 .container {
-  width: min(
-    calc(100% - 2 * var(--container-padding)),
-    var(--container-width)
-  );
+  width: min(calc(100% - 2 * var(--container-padding)), var(--container-width));
   margin-inline: auto;
 }
 
@@ -154,7 +145,6 @@ a:focus:not(:focus-visible) {
   margin-top: var(--space-sm);
   color: var(--color-text-muted);
 }
-
 
 /* 4. NAVIGATION
 ======================================== */
@@ -196,7 +186,6 @@ a:focus:not(:focus-visible) {
   color: var(--color-leaf-deep);
 }
 
-
 /* Theme Toggle */
 
 .theme-toggle {
@@ -224,7 +213,6 @@ a:focus:not(:focus-visible) {
   background: var(--color-border);
 }
 
-
 /* Mobile Menu Button */
 
 .menu-toggle {
@@ -237,7 +225,6 @@ a:focus:not(:focus-visible) {
   background: var(--color-surface);
   color: var(--color-text);
 }
-
 
 /* 5. HERO SECTION
 ======================================== */
@@ -283,7 +270,6 @@ a:focus:not(:focus-visible) {
   font-size: 1.05rem;
 }
 
-
 /* Hero Actions */
 
 .hero-actions {
@@ -292,7 +278,6 @@ a:focus:not(:focus-visible) {
   gap: var(--space-sm);
   margin-top: var(--space-lg);
 }
-
 
 /* Hero Portrait */
 
@@ -314,7 +299,6 @@ a:focus:not(:focus-visible) {
   object-fit: cover;
   object-position: center 35%;
 }
-
 
 /* 6. ABOUT SECTION
 ======================================== */
@@ -363,7 +347,6 @@ a:focus:not(:focus-visible) {
 .about-card li {
   color: var(--color-text-muted);
 }
-
 
 /* 7. PROJECTS SECTION
 ======================================== */
@@ -422,7 +405,7 @@ a:focus:not(:focus-visible) {
 }
 
 .project-featured p {
-  color: #C5C9BF;
+  color: #c5c9bf;
 }
 
 .project-tech {
@@ -442,7 +425,7 @@ a:focus:not(:focus-visible) {
 }
 
 .project-featured .project-tech li {
-  border-color: #55594F;
+  border-color: #55594f;
 }
 
 .project-status {
@@ -450,13 +433,463 @@ a:focus:not(:focus-visible) {
   padding: 6px 12px;
 
   border-radius: var(--radius-full);
-  background: #FCE88B;
+  background: #fce88b;
   color: #594600;
 
   font-size: 0.75rem;
   font-weight: 600;
 }
 
+/* PROJECT VISUALS
+======================================== */
+
+.project-visual {
+  width: 100%;
+  min-height: 220px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+
+/* SANNABOT */
+
+.visual-sannabot {
+  padding: var(--space-lg);
+  background:
+    radial-gradient(circle at 80% 15%, #356b3b 0, transparent 40%), #17251c;
+}
+
+.chat-window {
+  width: min(100%, 340px);
+  overflow: hidden;
+  border: 1px solid #435849;
+  border-radius: 14px;
+  background: #101a14;
+  color: #f5f5ef;
+  font-size: 0.75rem;
+  box-shadow: 0 20px 45px #00000040;
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border-bottom: 1px solid #35483a;
+}
+
+.chat-avatar {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-leaf);
+  color: #142016;
+  font-weight: 800;
+}
+
+.chat-header div {
+  display: grid;
+  gap: 3px;
+}
+
+.chat-header div span {
+  color: #9cae9e;
+  font-size: 0.65rem;
+}
+
+.chat-online {
+  width: 8px;
+  height: 8px;
+  margin-left: auto;
+  border-radius: 50%;
+  background: #78d68a;
+}
+
+.chat-body {
+  display: grid;
+  gap: 10px;
+  padding: 14px 12px;
+}
+
+.chat-message {
+  max-width: 85%;
+  padding: 9px 11px;
+  border-radius: 10px;
+  line-height: 1.5;
+}
+
+.chat-message.received {
+  justify-self: start;
+  background: #29382d;
+}
+
+.chat-message.sent {
+  justify-self: end;
+  background: #356b3b;
+}
+
+.chat-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 11px;
+  border-top: 1px solid #35483a;
+  color: #9cae9e;
+}
+
+/* ACODE PRETTIER */
+
+.visual-acode {
+  padding: var(--space-lg);
+  background:
+    radial-gradient(circle at 10% 90%, #4d4621 0, transparent 45%), #24251f;
+}
+
+.editor-window {
+  width: min(100%, 340px);
+  overflow: hidden;
+  border: 1px solid #505047;
+  border-radius: 12px;
+  background: #171914;
+  color: #e5e7df;
+  box-shadow: 0 20px 45px #00000040;
+}
+
+.editor-header {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 11px;
+  border-bottom: 1px solid #34372f;
+}
+
+.editor-header > span,
+.browser-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #f6c945;
+}
+
+.editor-header > span:nth-child(2) {
+  background: #78a94b;
+}
+
+.editor-header > span:nth-child(3) {
+  background: #b5b8a9;
+}
+
+.editor-header small {
+  margin-left: 8px;
+  color: #a5aa9c;
+  font-family: var(--font-mono);
+}
+
+.editor-code {
+  padding: 18px 12px;
+  font-family: var(--font-mono);
+  font-size: clamp(0.58rem, 2vw, 0.72rem);
+  line-height: 2;
+  white-space: nowrap;
+}
+
+.editor-code div span {
+  margin-right: 10px;
+  color: #777d70;
+}
+
+.editor-code b {
+  color: #f6c945;
+}
+
+.editor-code i {
+  color: #a5d18a;
+  font-style: normal;
+}
+
+.editor-code em {
+  color: #e5a6d5;
+  font-style: normal;
+}
+
+.editor-code strong {
+  color: #85c6e8;
+}
+
+.editor-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border-top: 1px solid #34372f;
+  color: #a5aa9c;
+  font-size: 0.65rem;
+}
+
+/* FIQKING PORTFOLIO */
+
+.visual-portfolio {
+  padding: var(--space-lg);
+  background:
+    radial-gradient(circle at 85% 10%, #fce88b 0, transparent 45%), #e9eee0;
+}
+
+.browser-window {
+  width: min(100%, 340px);
+  overflow: hidden;
+  border: 1px solid #d5dacd;
+  border-radius: 12px;
+  background: #fafaf6;
+  color: #242820;
+  box-shadow: 0 20px 45px #00000025;
+}
+
+.browser-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-bottom: 1px solid #eaece5;
+}
+
+.browser-dots {
+  display: flex;
+  gap: 4px;
+}
+
+.browser-dots span:nth-child(2) {
+  background: #78a94b;
+}
+
+.browser-dots span:nth-child(3) {
+  background: #c5c9bf;
+}
+
+.browser-address {
+  flex: 1;
+  padding: 5px 10px;
+  border-radius: 5px;
+  background: #f0f1eb;
+  color: #73786d;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  text-align: center;
+}
+
+.browser-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.browser-brand {
+  margin-bottom: 14px;
+  color: #356b3b;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.browser-label {
+  margin-bottom: 8px;
+  color: #73786d;
+  font-family: var(--font-mono);
+  font-size: 0.55rem;
+  letter-spacing: 0.08em;
+}
+
+.browser-content strong {
+  font-size: clamp(1rem, 3vw, 1.4rem);
+  line-height: 1.3;
+}
+
+.browser-lines {
+  display: grid;
+  gap: 6px;
+  width: 75%;
+  margin-top: 12px;
+}
+
+.browser-lines span {
+  height: 5px;
+  border-radius: 5px;
+  background: #e5e8df;
+}
+
+.browser-lines span:last-child {
+  width: 65%;
+}
+
+.browser-button {
+  margin-top: 14px;
+  padding: 7px 12px;
+  border-radius: 5px;
+  background: #356b3b;
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: 600;
+}
+
+/* PROJECT VISUAL RESPONSIVE */
+
+@media (max-width: 480px) {
+  .project-visual {
+    min-height: 190px;
+  }
+
+  .visual-sannabot,
+  .visual-acode,
+  .visual-portfolio {
+    padding: var(--space-md);
+  }
+}
+
+/* PROJECT DESIGN ENHANCEMENT
+======================================== */
+
+/* Card foundation */
+
+.project-card {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+  border-radius: var(--radius-lg);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.project-card:not(.project-featured) {
+  background: linear-gradient(
+    145deg,
+    var(--color-surface),
+    color-mix(in srgb, var(--color-surface) 92%, var(--color-leaf))
+  );
+}
+
+.project-card:not(.project-featured):hover {
+  transform: translateY(-5px);
+  border-color: var(--color-leaf);
+  box-shadow: 0 14px 35px #0000000d;
+}
+
+/* Featured project */
+
+.project-featured {
+  border-color: transparent;
+  background:
+    radial-gradient(circle at 90% 10%, #356b3b 0, transparent 45%),
+    var(--color-text);
+  color: var(--color-background);
+}
+
+.project-featured p {
+  color: var(--color-background);
+  opacity: 0.78;
+}
+
+/* Typography */
+
+.project-info {
+  max-width: 520px;
+}
+
+.project-category {
+  margin-bottom: 1rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  opacity: 0.8;
+}
+
+.project-card h3 {
+  margin-bottom: 0.85rem;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 750;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+.project-card p {
+  max-width: 42ch;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+/* Technology tags */
+
+.project-tech {
+  gap: 8px;
+  margin-top: 1.25rem;
+}
+
+.project-tech li {
+  padding: 7px 12px;
+  border-color: var(--color-border);
+  background: color-mix(in srgb, var(--color-surface) 85%, var(--color-leaf));
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.project-featured .project-tech li {
+  border-color: #ffffff30;
+  background: #ffffff12;
+  color: var(--color-background);
+}
+
+/* Status badge */
+
+.project-status {
+  padding: 7px 13px;
+  border: 1px solid #d8bd53;
+  border-radius: var(--radius-full);
+  background: var(--color-primary-soft);
+  color: #594600;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* Visual spacing */
+
+.project-visual {
+  min-height: 235px;
+  border: 1px solid #00000008;
+  border-radius: var(--radius-md);
+}
+
+.project-featured .project-visual {
+  margin-bottom: 0.25rem;
+}
+
+/* Responsive refinement */
+
+@media (max-width: 768px) {
+  .project-card {
+    padding: var(--space-md);
+  }
+
+  .project-card h3 {
+    font-size: 1.5rem;
+  }
+
+  .project-card p {
+    font-size: 0.875rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card {
+    transition: none;
+  }
+
+  .project-card:not(.project-featured):hover {
+    transform: none;
+  }
+}
 
 /* 8. SANNAS SECTION
 ======================================== */
@@ -501,13 +934,13 @@ a:focus:not(:focus-visible) {
 .sannas-intro p {
   max-width: 480px;
   margin-bottom: var(--space-sm);
-  color: #C5C9BF;
+  color: #c5c9bf;
 }
 
 .sannas-signature {
   margin-top: var(--space-lg);
 
-  color: #C5C9BF;
+  color: #c5c9bf;
   font-family: var(--font-mono);
   font-size: 0.7rem;
 }
@@ -545,13 +978,12 @@ a:focus:not(:focus-visible) {
   padding: 6px 12px;
 
   border-radius: var(--radius-full);
-  background: #FCE88B;
+  background: #fce88b;
   color: #594600;
 
   font-size: 0.75rem;
   font-weight: 600;
 }
-
 
 /* 9. LEARNING JOURNEY
 ======================================== */
@@ -639,7 +1071,6 @@ a:focus:not(:focus-visible) {
   font-size: 0.75rem;
 }
 
-
 /* 10. CONTACT SECTION
 ======================================== */
 
@@ -678,7 +1109,7 @@ a:focus:not(:focus-visible) {
   max-width: 520px;
   margin: var(--space-md) auto 0;
 
-  color: #C5C9BF;
+  color: #c5c9bf;
 }
 
 .contact-links {
@@ -692,7 +1123,7 @@ a:focus:not(:focus-visible) {
 .contact-links a {
   padding: 12px 24px;
 
-  border: 1px solid #55594F;
+  border: 1px solid #55594f;
   border-radius: var(--radius-full);
 
   color: var(--color-background);
@@ -713,7 +1144,6 @@ a:focus:not(:focus-visible) {
   border-color: var(--color-leaf-deep);
   color: var(--color-background);
 }
-
 
 /* 11. FOOTER
 ======================================== */
@@ -738,12 +1168,10 @@ a:focus:not(:focus-visible) {
   color: var(--color-leaf-deep);
 }
 
-
 /* 12. RESPONSIVE: TABLET & MOBILE
 ======================================== */
 
 @media (max-width: 768px) {
-
   /* Global */
   :root {
     --container-padding: 20px;
@@ -752,7 +1180,6 @@ a:focus:not(:focus-visible) {
   .section {
     padding-block: var(--space-xl);
   }
-
 
   /* Navigation */
   .site-nav {
@@ -800,7 +1227,6 @@ a:focus:not(:focus-visible) {
     padding: 12px;
   }
 
-
   /* Hero */
   section.hero {
     min-height: auto;
@@ -832,13 +1258,11 @@ a:focus:not(:focus-visible) {
     object-fit: cover;
   }
 
-
   /* About */
   .about-grid {
     grid-template-columns: 1fr;
     gap: var(--space-lg);
   }
-
 
   /* Projects */
   .projects-grid {
@@ -850,7 +1274,6 @@ a:focus:not(:focus-visible) {
     grid-row: auto;
   }
 
-
   /* Sannas */
   .sannas-content {
     grid-template-columns: 1fr;
@@ -861,19 +1284,16 @@ a:focus:not(:focus-visible) {
     padding: var(--space-lg);
   }
 
-
   /* Contact */
   .contact-content {
     padding: var(--space-xl) var(--space-md);
   }
 }
 
-
 /* 13. RESPONSIVE: SMALL MOBILE
 ======================================== */
 
 @media (max-width: 480px) {
-
   :root {
     --container-padding: 16px;
   }
@@ -890,7 +1310,6 @@ a:focus:not(:focus-visible) {
   .hero-visual {
     width: min(100%, 300px);
   }
-
 
   /* Journey */
   .journey-item {
@@ -913,12 +1332,10 @@ a:focus:not(:focus-visible) {
     padding: var(--space-sm);
   }
 
-
   /* Contact */
   .contact-content {
     padding: var(--space-xl) var(--space-md);
   }
-
 
   /* Footer */
   .site-footer {
@@ -927,12 +1344,10 @@ a:focus:not(:focus-visible) {
   }
 }
 
-
 /* 14. REDUCED MOTION
 ======================================== */
 
 @media (prefers-reduced-motion: reduce) {
-
   html {
     scroll-behavior: auto;
   }
